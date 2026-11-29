@@ -1,0 +1,8 @@
+{
+  "formatVersion": 1,
+  "name": "paintwarden-mega-pack",
+  "version": "4.0.1",
+  "dependencies": [],
+  "catalog": "catalog.json",
+  "assets": "assets.json"
+}
